@@ -3,6 +3,13 @@
 All notable changes to `atannex/desk-deploy` are documented here.
 This project follows [Semantic Versioning](https://semver.org).
 
+## [1.0.1] - 2026-11-21
+
+### Fixed
+
+- Allow `guzzlehttp/guzzle` 8 (`^7.8.2|^8.0`, as Laravel itself requires), so the package installs into
+  new Laravel 13 applications.
+
 ## [1.0.0] - 2026-11-21
 
 ### Added
@@ -33,4 +40,5 @@ This project follows [Semantic Versioning](https://semver.org).
 - Uploaded `.env` files never exist on the server with looser permissions than `shared.env_permissions`;
   local builds and artifacts are created private.
 
+[1.0.1]: https://github.com/atannex/desk-deploy/releases/tag/v1.0.1
 [1.0.0]: https://github.com/atannex/desk-deploy/releases/tag/v1.0.0
