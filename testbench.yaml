@@ -1,0 +1,2 @@
+providers:
+  - Atannex\DeskDeploy\DeskDeployServiceProvider
