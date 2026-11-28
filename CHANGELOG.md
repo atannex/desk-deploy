@@ -3,7 +3,7 @@
 All notable changes to `atannex/desk-deploy` are documented here.
 This project follows [Semantic Versioning](https://semver.org).
 
-## [Unreleased]
+## [1.0.2] - 2026-11-28
 
 ### Fixed
 
