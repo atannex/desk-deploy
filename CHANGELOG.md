@@ -3,6 +3,14 @@
 All notable changes to `atannex/desk-deploy` are documented here.
 This project follows [Semantic Versioning](https://semver.org).
 
+## [Unreleased]
+
+### Fixed
+
+- The PHP version preflight check now reads `config.platform.php` from the project's `composer.json`. When
+  the platform is pinned, it compares the server's PHP with the pin instead of the local PHP binary. It no
+  longer warns when the pin already matches the server, and it warns if the pin is newer than the server.
+
 ## [1.0.1] - 2026-11-21
 
 ### Fixed
